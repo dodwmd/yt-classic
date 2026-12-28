@@ -7,13 +7,13 @@ let
   # backend/Containerfile together; a weekly workflow does it as a PR). By hand: bump the version and set sha256 to
   # the release's SHA2-256SUMS entry for yt-dlp (hex) or the output of
   #   nix-prefetch-url https://github.com/yt-dlp/yt-dlp/releases/download/<version>/yt-dlp
-  ytDlpVersion = "2026.10.26";
+  ytDlpVersion = "2026.12.12";
   yt-dlp-latest = pkgs.stdenvNoCC.mkDerivation {
     pname = "yt-dlp";
     version = ytDlpVersion;
     src = pkgs.fetchurl {
       url = "https://github.com/yt-dlp/yt-dlp/releases/download/${ytDlpVersion}/yt-dlp";
-      sha256 = "1wzvbaq6s1isc1jg6hj8ycndngfs891jmlqk1x9rkwc9jkl6j7p5";
+      sha256 = "64dc23fcd1838b1c085d20b4e60c63add7d8847f93348f58f28dc91ddf9a07cf";
     };
     dontUnpack = true;
     nativeBuildInputs = [ pkgs.makeWrapper ];
